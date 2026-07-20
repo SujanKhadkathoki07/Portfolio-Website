@@ -46,7 +46,7 @@ export const projects = [
     stack: ["Python", "Streamlit", "PyTorch", "OpenCV", "HTML","CSS","RoboFlow"],
     github: "https://github.com/SujanKhadkathoki07/American-Sign-Language-detection",
     live: "",
-    status: "shipped",
+    status: "in-progress",
   },
   {
     id: "proj-02",
@@ -67,7 +67,7 @@ export const projects = [
       "A self-hosted notes app for developers — write in markdown, search across everything instantly, organize with nested tags.",
     stack: ["HTML", "CSS", "JavaScript", "PHP"],
     github: "https://github.com/SujanKhadkathoki07/A-hostel-website",
-    live: "",
+    live: "https://a-hostel-website.vercel.app/",
     status: "in-progress",
   },
   {
@@ -90,7 +90,7 @@ export const projects = [
       "Simulation of how lift works in real world.",
     stack: ["HTML","CSS","JavaScript"],
     github: "https://github.com/SujanKhadkathoki07/Lift-Simulator",
-    live: "",
+    live: "https://lift-simulator-tau.vercel.app/",
     status: "shipped",
   },
 
