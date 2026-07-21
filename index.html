@@ -4,17 +4,36 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Sujan Khadkathoki — Full Stack Developer (MERN). Portfolio of projects built with React, Node.js, Express and MongoDB." />
+    <meta
+      name="description"
+      content="Sujan Khadkathoki — Full Stack Developer (MERN). Portfolio of projects built with React, Node.js, Express and MongoDB."
+    />
     <title>Sujan Khadkathoki | Full Stack Developer</title>
     <script>
       // Set theme before React mounts, so there's no white flash
       // when the site loads in a system that prefers dark mode.
       (function () {
         var saved = localStorage.getItem("theme");
-        var prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+        var prefersLight = window.matchMedia(
+          "(prefers-color-scheme: light)",
+        ).matches;
         var theme = saved || (prefersLight ? "light" : "dark");
         if (theme === "dark") document.documentElement.classList.add("dark");
       })();
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-NVWLPM52TV"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-NVWLPM52TV");
     </script>
   </head>
   <body>
